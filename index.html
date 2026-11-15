@@ -14,48 +14,57 @@
 </head>
 <body>
   <h1>Cronos — Política de Privacidad</h1>
-  <p class="date">Última actualización: abril 2026</p>
+  <p class="date">Última actualización: noviembre de 2026</p>
 
-  <p>Cronos es una aplicación de seguimiento deportivo en tiempo real para F1, MotoGP y fútbol. Esta política explica qué datos recopilamos, cómo los usamos y cómo los protegemos.</p>
+  <p>Cronos es una aplicación para seguir en directo la F1, MotoGP (con Moto2 y Moto3), IndyCar y el fútbol. Esta política explica qué datos recogemos, para qué los usamos y cómo los protegemos. No hace falta crear una cuenta para usar Cronos.</p>
 
-  <h2>1. Datos que recopilamos</h2>
-  <p>Cronos recopila los siguientes datos para el funcionamiento de la app:</p>
+  <h2>1. Datos que recogemos</h2>
   <ul>
-    <li><strong>Token de notificaciones push (FCM):</strong> para enviar alertas deportivas. Se almacena en nuestros servidores y se asocia a tus preferencias.</li>
-    <li><strong>Preferencias de usuario:</strong> deportes seleccionados, ligas favoritas, pilotos y equipos favoritos, configuración de idioma y tema. Se almacenan localmente en tu dispositivo.</li>
-    <li><strong>Datos de suscripción:</strong> gestionados por RevenueCat. No almacenamos datos de pago — toda la información de compra es procesada por Google Play y RevenueCat.</li>
+    <li><strong>Token de notificaciones (FCM):</strong> el identificador que da Google a tu dispositivo para recibir avisos. Lo guardamos en nuestros servidores junto con tus preferencias de avisos.</li>
+    <li><strong>Preferencias para los avisos:</strong> deportes y categorías que sigues, ligas, equipos, pilotos y eventos favoritos, qué tipos de aviso quieres recibir y la zona horaria del móvil (para darte las horas en la tuya). Se guardan en nuestros servidores, asociadas al token de notificaciones, para mandarte solo los avisos que te interesan.</li>
+    <li><strong>Ajustes de la app:</strong> idioma, tema y otras opciones de la pantalla. Se guardan solo en tu dispositivo.</li>
+    <li><strong>Estadísticas de uso anónimas:</strong> qué pantallas y funciones se usan (por ejemplo, abrir la app o tocar un aviso), con la versión de la app, el sistema (Android o iOS) y el idioma. Se asocian a un identificador aleatorio que genera la app al instalarse, que no es el token de notificaciones y no te identifica. Se guardan en nuestros servidores, no en servicios de analítica de terceros.</li>
+    <li><strong>Datos de suscripción:</strong> los gestiona RevenueCat. No guardamos datos de pago: Google Play y RevenueCat procesan toda la información de compra.</li>
+  </ul>
+  <p>No recogemos tu nombre, tu correo, tu ubicación, tus contactos ni ningún otro dato que te identifique directamente.</p>
+
+  <h2>2. Para qué usamos los datos</h2>
+  <ul>
+    <li>Enviarte notificaciones sobre los deportes, equipos y pilotos que sigues.</li>
+    <li>Personalizar el contenido de la app según tus preferencias.</li>
+    <li>Saber qué funciones se usan y detectar fallos para mejorar la app.</li>
+    <li>Gestionar tu suscripción Cronos Pro a través de RevenueCat.</li>
+  </ul>
+  <p>No vendemos tus datos ni los usamos para publicidad.</p>
+
+  <h2>3. Servicios de terceros</h2>
+  <ul>
+    <li><strong>Firebase Cloud Messaging (Google):</strong> envío de notificaciones.</li>
+    <li><strong>RevenueCat:</strong> gestión de las suscripciones.</li>
+    <li><strong>Railway:</strong> alojamiento de nuestro servidor.</li>
+    <li><strong>MongoDB Atlas:</strong> base de datos donde se guardan los tokens, las preferencias de avisos y las estadísticas de uso.</li>
+    <li><strong>Proveedores de datos deportivos y meteorológicos</strong> (como API-Football): nuestro servidor les pide resultados, horarios y el tiempo de los circuitos. No reciben ningún dato tuyo.</li>
   </ul>
 
-  <h2>2. Cómo usamos los datos</h2>
+  <h2>4. Cuánto tiempo guardamos los datos</h2>
   <ul>
-    <li>Enviar notificaciones push sobre eventos deportivos en tiempo real.</li>
-    <li>Personalizar el contenido de la app según tus deportes y favoritos.</li>
-    <li>Gestionar tu suscripción Premium a través de RevenueCat.</li>
+    <li>El token de notificaciones y tus preferencias se borran cuando Google nos indica que el token ya no es válido, por ejemplo al desinstalar la app.</li>
+    <li>Las estadísticas de uso se borran automáticamente a los 90 días.</li>
   </ul>
-
-  <h2>3. Compartición de datos con terceros</h2>
-  <p>Cronos utiliza los siguientes servicios de terceros:</p>
-  <ul>
-    <li><strong>Firebase Cloud Messaging (Google):</strong> para el envío de notificaciones push.</li>
-    <li><strong>RevenueCat:</strong> para la gestión de suscripciones in-app.</li>
-    <li><strong>API-Football / Jolpica / OpenF1:</strong> para obtener datos deportivos en tiempo real. No se comparten datos personales con estas APIs.</li>
-    <li><strong>Render.com:</strong> proveedor de hosting del backend. Los tokens FCM se almacenan en MongoDB Atlas.</li>
-  </ul>
-
-  <h2>4. Retención de datos</h2>
-  <p>Los tokens FCM se eliminan automáticamente cuando dejas de usar la app o desinstala Cronos. Puedes solicitar la eliminación de tus datos en cualquier momento contactándonos.</p>
+  <p>Puedes pedirnos en cualquier momento que borremos tus datos escribiéndonos al correo de contacto.</p>
 
   <h2>5. Seguridad</h2>
-  <p>Todos los datos se transmiten mediante HTTPS. Los tokens de notificación se almacenan de forma segura en MongoDB Atlas con acceso restringido.</p>
+  <p>Todos los datos viajan cifrados mediante HTTPS. La base de datos tiene el acceso restringido.</p>
 
   <h2>6. Menores</h2>
-  <p>Cronos no está dirigida a menores de 13 años y no recopila conscientemente datos de menores.</p>
+  <p>Cronos no está dirigida a menores de 13 años y no recoge de forma consciente datos de menores.</p>
 
   <h2>7. Cambios en esta política</h2>
-  <p>Cualquier cambio en esta política se publicará en esta página con la fecha de actualización.</p>
+  <p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha.</p>
 
   <h2>8. Contacto</h2>
   <p>Para cualquier consulta sobre privacidad: <a href="mailto:cronos.tracking@gmail.com">cronos.tracking@gmail.com</a></p>
+  <p>Consulta también las <a href="condiciones.html">condiciones del servicio</a>.</p>
 
   <br><br>
   <p style="color:#aaa; font-size:13px;">© 2026 Cronos. Todos los derechos reservados.</p>
